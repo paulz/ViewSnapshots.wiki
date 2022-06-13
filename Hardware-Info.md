@@ -1,5 +1,8 @@
 
 ### Github macOS runner
+
+https://github.com/paulz/ViewSnapshots/runs/6848786476?check_suite_focus=true#step:3:10
+
 ```
 Hardware:
      Hardware Overview:
@@ -34,4 +37,46 @@ Graphics/Displays:
            Mirror: Off
            Online: Yes
        Vendor ID: 0x15ad
+```
+
+### Xcode Cloud
+
+https://gist.github.com/paulz/44661b6e606f4d0745d58085d74087ba#file-xcode-cloud-hardware-txt-L1
+
+```
+Hardware:
+    Hardware Overview:
+      Model Name: Mac
+      Model Identifier: MacVM1,1
+      Processor Name: Unknown
+      Processor Speed: 2 GHz
+      Number of Processors: 4
+      Total Number of Cores: 4
+      L2 Cache (per Processor): 4 MB
+      L3 Cache (per Processor): 16 MB
+      Memory: 16 GB
+      System Firmware Version: AVM11.88Z.0003.D00.2110230656
+      OS Loader Version: 540.120.3~6
+      SMC Version (system): 1.13f3
+      Serial Number (system): XCCXSKVFPYSR
+      Hardware UUID: 44267854-047E-445F-8228-BFD60186F0C6
+      Provisioning UDID: 44267854-047E-445F-8228-BFD60186F0C6
+Graphics/Displays:
+    Display:
+      Type: GPU
+      Bus: PCIe
+      PCIe Lane Width: x1
+      VRAM (Total): 7 MB
+      Device ID: 0x1111
+      Revision ID: 0x0002
+      Displays:
+        Display:
+          Resolution: 1920 x 1080 (1080p FHD - Full High Definition)
+          UI Looks like: 1920 x 1080 @ 75.00Hz
+          Framebuffer Depth: 24-Bit Color (ARGB8888)
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+          Connection Type: Internal
+      Vendor ID: 0x1234
 ```
